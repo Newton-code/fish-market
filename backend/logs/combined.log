@@ -1,0 +1,11 @@
+{"level":"error","message":"Failed to start server: syncDB is not a function","service":"fish-market-backend","stack":"TypeError: syncDB is not a function\n    at startServer (C:\\Users\\DELL\\Desktop\\fish-market\\backend\\src\\index.js:46:11)","timestamp":"2025-10-28T10:44:12.052Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-10-28T10:44:37.123Z"}
+{"level":"info","message":"Bank payment initiated: Order 1, Amount 25.99, Transaction BANK_1761648755630_kk2bvtaxt","service":"fish-market-backend","timestamp":"2025-10-28T10:52:35.630Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-10-28T11:43:03.650Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-10-28T11:50:26.018Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-10-28T12:07:23.332Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-10-28T12:18:33.167Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-11-04T09:54:33.054Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-11-04T10:04:26.093Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-11-04T10:25:54.220Z"}
+{"level":"info","message":"Server running on port 5000","service":"fish-market-backend","timestamp":"2025-11-04T10:39:44.415Z"}

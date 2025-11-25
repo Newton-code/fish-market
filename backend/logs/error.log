@@ -1,0 +1,1 @@
+{"level":"error","message":"Failed to start server: syncDB is not a function","service":"fish-market-backend","stack":"TypeError: syncDB is not a function\n    at startServer (C:\\Users\\DELL\\Desktop\\fish-market\\backend\\src\\index.js:46:11)","timestamp":"2025-10-28T10:44:12.052Z"}
